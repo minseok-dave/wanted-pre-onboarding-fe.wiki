@@ -1,7 +1,7 @@
 ### 📅 Plans
 
 * [기능명세서](https://github.com/conqueror-G/wanted-pre-onboarding-fe/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
-* [기술스택 및 선정이유](12)
+* [기술스택 및 선정이유](https://github.com/conqueror-G/wanted-pre-onboarding-fe/wiki/%08%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%84%A0%EC%A0%95%EC%9D%B4%EC%9C%A0)
 * [React 라우팅](12)
 
 ### Rules
