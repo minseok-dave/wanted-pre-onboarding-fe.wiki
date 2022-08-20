@@ -9,8 +9,7 @@
 * 일정 등록하는 방법을 알아볼까요?
 * 여기 보이는 입력창에 작성하려는 내용을 작성합니다.  
 <img src="https://user-images.githubusercontent.com/90183279/185435887-1d7dc0a1-d948-45e3-8b2a-512fae75ac2f.png" width="400" height="400"/>
-
-  - Create 버튼을 클릭하거나 Enter 키를 누르면 등록이 완료됩니다.
+* Create 버튼을 클릭하거나 Enter 키를 누르면 등록이 완료됩니다.
     <br />
     <img src="https://user-images.githubusercontent.com/90183279/185436359-ef8db209-9d05-44b5-9329-7f9591db215d.png" width="400" height="400"/>
 
