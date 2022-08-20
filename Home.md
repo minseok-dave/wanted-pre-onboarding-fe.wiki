@@ -1,1 +1,9 @@
-Welcome to the wanted-pre-onboarding-fe wiki!
+### 📅 Plans
+
+* [기능명세서](12)
+* [기술스택 및 선정이유]
+* [React 라우팅]
+
+### Rules
+* 
+
