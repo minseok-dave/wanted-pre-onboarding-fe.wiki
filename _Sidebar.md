@@ -6,5 +6,5 @@
   * [React 라우팅](https://github.com/conqueror-G/wanted-pre-onboarding-fe/wiki/React-%EB%9D%BC%EC%9A%B0%ED%8C%85)
 
 * ## 📌 Rules
-  * [커밋 및 코딩 컨벤션](12)
+  * [커밋 및 코딩 컨벤션](https://github.com/conqueror-G/wanted-pre-onboarding-fe/wiki/%08%EC%BB%A4%EB%B0%8B-%EB%B0%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
   * [브랜치](12)
