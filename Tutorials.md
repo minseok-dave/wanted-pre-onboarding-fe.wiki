@@ -1,10 +1,10 @@
-1. Sign-in, Sign-up
+## Sign-in, Sign-up
 
 * 우리 사이트를 처음 이용한다면 Sign Up을 눌러서 회원가입을 진행해보세요 😊
   <img src="https://user-images.githubusercontent.com/90183279/185435012-47846be1-ccc9-411b-845e-e71c1ab486cf.png" width="400" height="400"/>
 * 회원가입에 성공한다면 별도의 로그인은 필요 없습니다. 😀 바로 서비스를 이용해보세요.
 
-2. Todo List
+## Todo List
 
 #### 일정 등록하는 방법을 알아볼까요?
 * 여기 보이는 입력창에 작성하려는 내용을 작성합니다.  
