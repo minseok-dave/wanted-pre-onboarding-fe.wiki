@@ -10,6 +10,6 @@
   * [브랜치](https://github.com/conqueror-G/wanted-pre-onboarding-fe/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98)
 
 * ## 📝 Rectoring Plans
-  ** [Plan](https://github.com/conqueror-G/wanted-pre-onboarding-fe/wiki/Refactoring-plan)
+  * [Plan](https://github.com/conqueror-G/wanted-pre-onboarding-fe/wiki/Refactoring-plan)
   
 * ## 📒 [Tutorials](https://github.com/conqueror-G/wanted-pre-onboarding-fe/wiki/Tutorials)
